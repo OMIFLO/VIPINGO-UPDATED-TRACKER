@@ -1,0 +1,1362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vipingo Development — Wastewater Treatment Expansion Tracker</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#16231F;
+    --ink-soft:#4A564E;
+    --paper:#EEEAE0;
+    --panel:#F8F6EF;
+    --white:#FFFFFF;
+    --line:#D9D3C2;
+    --teal:#1D70B7;
+    --teal-deep:#103E65;
+    --ochre:#8DC053;
+    --ochre-soft:#EEF6E5;
+    --critical:#9C3B2E;
+    --critical-bg:#F3E1DC;
+    --high:#B4772A;
+    --high-bg:#F3E5CC;
+    --medium:#6E6229;
+    --medium-bg:#EDE8C9;
+    --low:#4E6357;
+    --low-bg:#DFE6DF;
+    --shadow: 0 2px 14px rgba(22,35,31,0.08);
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;background:var(--paper);color:var(--ink);font-family:'IBM Plex Sans',sans-serif;}
+  body{min-height:100vh;}
+  .app{display:flex;min-height:100vh;}
+
+  .rail{
+    width:74px;flex-shrink:0;background:var(--teal-deep);color:#E9E4D4;
+    display:flex;flex-direction:column;align-items:center;padding:20px 0;gap:6px;
+  }
+  .rail-mark{
+    font-family:'Fraunces',serif;font-weight:600;font-size:15px;letter-spacing:0.02em;
+    color:var(--ochre-soft);margin-bottom:28px;writing-mode:vertical-rl;text-orientation:mixed;
+  }
+  .rail-btn{
+    width:52px;height:52px;border-radius:3px;border:none;background:transparent;color:#B9C4BC;
+    display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:19px;
+    transition:background .15s ease, color .15s ease;position:relative;
+  }
+  .rail-btn:hover{background:rgba(255,255,255,0.06);color:#F2EFE4;}
+  .rail-btn.active{background:rgba(234,223,197,0.14);color:var(--ochre-soft);}
+  .rail-btn.active::before{
+    content:'';position:absolute;left:-20px;top:8px;bottom:8px;width:3px;background:var(--ochre);border-radius:2px;
+  }
+
+  .main{flex:1;min-width:0;display:flex;flex-direction:column;}
+  .topbar{
+    background:var(--white);border-bottom:1px solid var(--line);padding:16px 32px;
+    display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 24px;
+  }
+  .topbar .brand{display:flex;align-items:center;gap:16px;}
+  .topbar .brand img{height:52px;width:auto;flex-shrink:0;}
+  .topbar h1{
+    font-family:'Fraunces',serif;font-weight:500;font-size:22px;margin:0;color:var(--teal-deep);
+    letter-spacing:0.01em;
+  }
+  .topbar .client{color:var(--ink-soft);font-size:13.5px;margin-top:3px;}
+  .topbar .meta{text-align:right;font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--ink-soft);line-height:1.6;}
+  .sync-flag{display:inline-flex;align-items:center;gap:5px;font-size:10.5px;color:var(--ink-soft);margin-left:10px;}
+  .sync-flag .d{width:6px;height:6px;border-radius:50%;background:#7A9484;}
+
+  .content{padding:28px 32px 60px;flex:1;}
+
+  .hero-row{display:flex;gap:20px;flex-wrap:wrap;margin-bottom:22px;}
+  .hero-card{
+    background:var(--teal-deep);color:#EFEAD9;border-radius:4px;padding:26px 28px;
+    flex:1 1 240px;position:relative;overflow:hidden;
+  }
+  .hero-card::after{
+    content:'';position:absolute;right:-30px;top:-30px;width:130px;height:130px;border-radius:50%;
+    background:radial-gradient(circle,rgba(176,126,51,0.35),transparent 70%);
+  }
+  .hero-num{font-family:'Fraunces',serif;font-size:56px;font-weight:500;line-height:1;position:relative;}
+  .hero-label{font-size:12.5px;color:#C7CFC5;margin-top:8px;letter-spacing:.02em;position:relative;}
+  .stat-mini-grid{display:flex;gap:14px;flex:2 1 420px;flex-wrap:wrap;}
+  .stat-mini{
+    background:var(--white);border:1px solid var(--line);border-radius:4px;padding:16px 18px;flex:1 1 100px;
+    cursor:pointer;transition:box-shadow .15s ease, transform .15s ease;
+  }
+  .stat-mini:hover{box-shadow:var(--shadow);transform:translateY(-1px);}
+  .stat-mini .n{font-family:'Fraunces',serif;font-size:28px;font-weight:500;}
+  .stat-mini .l{font-size:11.5px;color:var(--ink-soft);margin-top:4px;}
+  .stat-mini.crit .n{color:var(--critical);}
+  .stat-mini.high .n{color:var(--high);}
+  .stat-mini.med .n{color:var(--medium);}
+  .stat-mini.low .n{color:var(--low);}
+  .stat-mini.plain .n{color:var(--teal-deep);}
+
+  .panel{
+    background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:22px 24px;margin-bottom:20px;
+  }
+  .panel h2{
+    font-family:'Fraunces',serif;font-weight:500;font-size:16px;margin:0 0 16px;color:var(--teal-deep);
+  }
+  .status-bar{display:flex;height:14px;border-radius:2px;overflow:hidden;border:1px solid var(--line);}
+  .status-bar div{height:100%;}
+  .status-legend{display:flex;gap:18px;flex-wrap:wrap;margin-top:12px;font-size:12px;color:var(--ink-soft);}
+  .status-legend span{display:inline-flex;align-items:center;gap:6px;}
+  .dot{width:8px;height:8px;border-radius:50%;display:inline-block;}
+
+  table.team{width:100%;border-collapse:collapse;font-size:13px;}
+  table.team th{
+    text-align:left;font-weight:600;color:var(--ink-soft);font-size:11px;letter-spacing:.02em;
+    padding:6px 10px;border-bottom:1px solid var(--line);
+  }
+  table.team td{padding:9px 10px;border-bottom:1px solid var(--line);}
+  table.team tr:last-child td{border-bottom:none;}
+
+  .toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px;align-items:center;}
+  .search{
+    flex:1 1 220px;background:var(--white);border:1px solid var(--line);border-radius:4px;padding:9px 12px;
+    font-family:'IBM Plex Sans',sans-serif;font-size:13.5px;color:var(--ink);
+  }
+  .chip{
+    background:var(--white);border:1px solid var(--line);border-radius:20px;padding:6px 14px;font-size:12.5px;
+    cursor:pointer;color:var(--ink-soft);transition:all .15s ease;
+  }
+  .chip.active{background:var(--teal-deep);border-color:var(--teal-deep);color:#EFEAD9;}
+  select.filter-select{
+    background:var(--white);border:1px solid var(--line);border-radius:4px;padding:8px 10px;font-size:12.5px;
+    font-family:'IBM Plex Sans',sans-serif;color:var(--ink);
+  }
+
+  .phase-banner{
+    font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.05em;color:var(--ink-soft);
+    margin:20px 0 8px;padding-left:2px;border-left:3px solid var(--ochre);padding-left:10px;text-transform:uppercase;
+  }
+  .phase-banner:first-child{margin-top:0;}
+
+  .m-row{
+    display:grid;grid-template-columns:64px 1.5fr 130px 100px 100px 120px 130px;gap:12px;align-items:center;
+    background:var(--white);border:1px solid var(--line);border-radius:4px;padding:13px 16px;margin-bottom:8px;
+    cursor:pointer;transition:box-shadow .15s ease,border-color .15s ease;
+  }
+  .m-row:hover{box-shadow:var(--shadow);border-color:#C4BCA5;}
+  .m-row .id{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--ink-soft);}
+  .m-row .name{font-size:13.5px;font-weight:500;}
+  .m-row .name .assigned{display:block;font-weight:400;font-size:11.5px;color:var(--ink-soft);margin-top:2px;}
+  .tag{
+    display:inline-block;font-size:10.5px;letter-spacing:.02em;padding:3px 9px;border-radius:20px;font-weight:600;
+    text-align:center;white-space:nowrap;
+  }
+  .tag.CRITICAL{background:var(--critical-bg);color:var(--critical);}
+  .tag.HIGH{background:var(--high-bg);color:var(--high);}
+  .tag.MEDIUM{background:var(--medium-bg);color:var(--medium);}
+  .tag.LOW{background:var(--low-bg);color:var(--low);}
+  .tag.status-NotStarted{background:#E7E3D6;color:#6B6250;}
+  .tag.status-InProgress{background:#DCE7EC;color:#365A6B;}
+  .tag.status-Completed{background:#DCEADD;color:#33613D;}
+  .tag.status-AtRisk{background:var(--critical-bg);color:var(--critical);}
+  .tag.status-OnHold{background:#EDE3F0;color:#6A4C79;}
+  .tag.status-NA{background:#E7E3D6;color:#8A8272;}
+  .m-row .due{font-size:12px;color:var(--ink-soft);font-family:'IBM Plex Mono',monospace;}
+  .m-row .bar-wrap{background:#E4DFCF;border-radius:20px;height:7px;overflow:hidden;}
+  .m-row .bar-fill{background:var(--teal);height:100%;}
+  .m-row .pct{font-size:11px;color:var(--ink-soft);margin-top:3px;}
+
+  .empty{text-align:center;padding:50px 20px;color:var(--ink-soft);font-size:13.5px;}
+
+  .m-page-head{
+    background:var(--teal-deep);color:#EFEAD9;border-radius:4px;padding:22px 28px;margin-bottom:20px;
+    position:relative;overflow:hidden;
+  }
+  .m-page-head::after{
+    content:'';position:absolute;right:-30px;top:-40px;width:150px;height:150px;border-radius:50%;
+    background:radial-gradient(circle,rgba(176,126,51,0.3),transparent 70%);
+  }
+  .m-page-head .breadcrumb{font-size:11.5px;color:#B9C4BC;position:relative;}
+  .m-page-head .breadcrumb span{cursor:pointer;text-decoration:underline;text-underline-offset:2px;}
+  .m-page-head .did{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--ochre-soft);margin-top:10px;position:relative;}
+  .m-page-head h2{font-family:'Fraunces',serif;font-weight:500;font-size:24px;margin:4px 0 12px;position:relative;}
+  .m-page-head .sub{font-size:12px;color:#C7CFC5;position:relative;}
+  .m-page-head .tags{margin-top:12px;position:relative;}
+
+  .section h3{
+    font-family:'Fraunces',serif;font-weight:500;font-size:15px;color:var(--teal-deep);margin:0 0 14px;
+    padding-bottom:8px;border-bottom:1px solid var(--line);
+  }
+  .meta-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px 18px;font-size:13px;}
+  .meta-grid .k{color:var(--ink-soft);font-size:11px;margin-bottom:3px;}
+  .meta-grid .v{font-weight:500;}
+  .desc-text{font-size:13.5px;line-height:1.65;color:var(--ink);background:var(--white);border:1px solid var(--line);border-radius:4px;padding:14px 16px;}
+  .notes-text{font-size:12.5px;line-height:1.6;color:var(--ink-soft);background:var(--ochre-soft);border-radius:4px;padding:11px 14px;margin-top:10px;}
+
+  .field-row{display:flex;gap:10px;margin-bottom:0;flex-wrap:wrap;}
+  .field{flex:1 1 140px;}
+  .field label{display:block;font-size:11px;color:var(--ink-soft);margin-bottom:4px;}
+  .field select, .field input[type=text], .field input[type=date]{
+    width:100%;background:var(--white);border:1px solid var(--line);border-radius:4px;padding:8px 10px;
+    font-family:'IBM Plex Sans',sans-serif;font-size:13px;color:var(--ink);
+  }
+  .slider-row{display:flex;align-items:center;gap:12px;margin-top:6px;}
+  .slider-row input[type=range]{flex:1;accent-color:var(--teal);}
+  .slider-row .val{font-family:'IBM Plex Mono',monospace;font-size:13px;width:42px;text-align:right;}
+
+  table.activity-table{width:100%;border-collapse:collapse;font-size:12.5px;background:var(--white);border:1px solid var(--line);border-radius:4px;overflow:hidden;}
+  table.activity-table th{
+    text-align:left;background:var(--teal-deep);color:#EFEAD9;font-weight:600;font-size:10.5px;letter-spacing:.02em;
+    padding:8px 10px;
+  }
+  table.activity-table td{padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top;}
+  table.activity-table tr:last-child td{border-bottom:none;}
+  table.activity-table input[type=text], table.activity-table input[type=date], table.activity-table select{
+    width:100%;border:1px solid transparent;background:transparent;padding:4px 5px;font-size:12.5px;
+    font-family:'IBM Plex Sans',sans-serif;color:var(--ink);border-radius:3px;
+  }
+  table.activity-table input:hover, table.activity-table select:hover,
+  table.activity-table input:focus, table.activity-table select:focus{border-color:var(--line);background:var(--panel);}
+  table.activity-table .rownum{color:var(--ink-soft);font-family:'IBM Plex Mono',monospace;font-size:11px;text-align:center;}
+  table.activity-table .del-btn{background:none;border:none;color:var(--ink-soft);cursor:pointer;font-size:13px;}
+  .add-activity-row{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap;}
+  .add-activity-row input, .add-activity-row select{
+    background:var(--white);border:1px solid var(--line);border-radius:4px;padding:8px 10px;font-size:12.5px;
+    font-family:'IBM Plex Sans',sans-serif;
+  }
+  .add-activity-row input[type=text]{flex:2 1 160px;}
+  .add-activity-row input[type=date]{flex:1 1 120px;}
+  .add-activity-row select{flex:1 1 110px;}
+
+  .btn{
+    background:var(--teal-deep);color:#EFEAD9;border:none;border-radius:4px;padding:9px 16px;font-size:12.5px;
+    cursor:pointer;font-family:'IBM Plex Sans',sans-serif;font-weight:500;
+  }
+  .btn:hover{background:var(--teal);}
+  .btn.ghost{background:transparent;color:var(--teal-deep);border:1px solid var(--line);}
+  .btn.ghost:hover{background:var(--white);}
+
+  .log-entry{background:var(--white);border:1px solid var(--line);border-radius:4px;padding:11px 13px;margin-bottom:8px;font-size:12.5px;}
+  .log-entry .lmeta{display:flex;justify-content:space-between;color:var(--ink-soft);font-size:11px;margin-bottom:5px;font-family:'IBM Plex Mono',monospace;}
+  .log-entry .action{color:var(--critical);font-size:11px;margin-top:6px;}
+  .log-form{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-bottom:10px;}
+  .log-form textarea{
+    grid-column:1/-1;background:var(--white);border:1px solid var(--line);border-radius:4px;padding:9px 11px;
+    font-family:'IBM Plex Sans',sans-serif;font-size:13px;resize:vertical;min-height:54px;
+  }
+  .log-form input{background:var(--white);border:1px solid var(--line);border-radius:4px;padding:8px 10px;font-size:12.5px;font-family:'IBM Plex Sans',sans-serif;}
+
+
+  .page-footer-nav{display:flex;gap:16px;margin-top:8px;font-size:12.5px;}
+  .page-footer-nav span{color:var(--teal);cursor:pointer;text-decoration:underline;text-underline-offset:2px;}
+  .save-note{font-size:11px;color:var(--ink-soft);margin-top:14px;}
+
+  @media (max-width:760px){
+    .m-row{grid-template-columns:1fr;gap:6px;}
+    .m-row .due, .m-row .bar-wrap{display:none;}
+    .rail{width:56px;}
+    .rail-mark{display:none;}
+    .topbar{padding:16px 18px;}
+    .content{padding:18px 16px 50px;}
+    .meta-grid{grid-template-columns:1fr 1fr;}
+    .log-form{grid-template-columns:1fr;}
+    table.activity-table{display:block;overflow-x:auto;}
+  }
+  .m-page-head .name-input{
+    font-family:'Fraunces',serif;font-weight:500;font-size:24px;margin:4px 0 12px;position:relative;
+    background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.25);border-radius:4px;
+    color:#EFEAD9;padding:6px 10px;width:100%;
+  }
+  .m-page-head .name-input:focus{outline:none;border-color:var(--ochre);background:rgba(255,255,255,0.14);}
+  textarea.desc-input{
+    width:100%;font-size:13.5px;line-height:1.65;color:var(--ink);background:var(--white);
+    border:1px solid var(--line);border-radius:4px;padding:12px 14px;font-family:'IBM Plex Sans',sans-serif;
+    resize:vertical;min-height:90px;
+  }
+  textarea.notes-input{
+    width:100%;font-size:12.5px;line-height:1.6;color:var(--ink);background:var(--ochre-soft);
+    border:1px solid var(--line);border-radius:4px;padding:10px 13px;margin-top:10px;font-family:'IBM Plex Sans',sans-serif;
+    resize:vertical;min-height:44px;
+  }
+  .editable-hint{font-size:10.5px;color:var(--ink-soft);margin-top:3px;letter-spacing:.02em;}
+  .config-inline{display:inline-flex;align-items:center;gap:6px;}
+  .config-inline input{
+    width:52px;background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.3);border-radius:4px;
+    color:#EFEAD9;padding:4px 6px;font-family:'IBM Plex Mono',monospace;font-size:13px;text-align:center;
+  }
+  .fact-row td:last-child input{
+    width:100%;border:1px solid transparent;background:transparent;padding:5px 6px;font-size:13px;
+    font-family:'IBM Plex Sans',sans-serif;color:var(--ink);border-radius:3px;
+  }
+  .fact-row td:last-child input:hover, .fact-row td:last-child input:focus{border-color:var(--line);background:var(--panel);}
+</style>
+</head>
+<body>
+
+<div class="app">
+  <div class="rail">
+    <div class="rail-mark">VDL</div>
+    <button class="rail-btn active" data-view="dashboard" title="Dashboard"><div>⌂</div></button>
+    <button class="rail-btn" data-view="milestones" title="Master Tracker"><div>☰</div></button>
+  </div>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="brand">
+        <img src="data:image/png;base64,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" alt="Omiflo logo">
+        <div>
+          <h1>Vipingo Development — Wastewater Treatment Expansion</h1>
+          <div class="client">Phase 1 Project Tracker &nbsp;·&nbsp; Built by Omiflo</div>
+        </div>
+      </div>
+      <div class="meta">
+        Design flow Phase 1: 300 m³/day &nbsp;·&nbsp; Programme: <span id="programmeMetaText">10 weeks</span> from client approval
+        <span class="sync-flag"><span class="d" id="syncDot"></span><span id="syncLabel">connecting…</span></span>
+      </div>
+    </div>
+
+    <div class="content" id="dashboardView"></div>
+    <div class="content" id="milestonesView" style="display:none;"></div>
+    <div class="content" id="detailView" style="display:none;"></div>
+  </div>
+</div>
+
+<script>
+const STATUSES = ["Not Started","In Progress","Completed","At Risk","On Hold","N/A"];
+const STATUS_CLASS = {
+  "Not Started":"status-NotStarted", "In Progress":"status-InProgress", "Completed":"status-Completed",
+  "At Risk":"status-AtRisk", "On Hold":"status-OnHold", "N/A":"status-NA"
+};
+const PRIORITIES = ["CRITICAL","HIGH","MEDIUM","LOW"];
+const PRIORITY_ORDER = { CRITICAL:0, HIGH:1, MEDIUM:2, LOW:3 };
+const DEFAULT_PROGRAMME_WEEKS = 10;
+
+const FIREBASE_URL = "https://mksc-tracker-default-rtdb.europe-west1.firebasedatabase.app";
+const DB_PATH = "vipingo_overrides";
+
+const MILESTONES = [
+  {
+    "id": "D01",
+    "name": "Client sign-off & contract execution",
+    "department": "Pre-Approval",
+    "assignedPerson": "Mshila Sio",
+    "status": "Completed",
+    "priority": "LOW",
+    "startWeek": 1,
+    "duration": 1,
+    "endWeek": 1,
+    "completion": 1.0,
+    "description": "The sign-off process has been successfully completed, and the duly signed copies of the contract have been exchanged between both parties. This marks the formal completion of the contracting process and allows us to proceed with the agreed project activities.",
+    "notes": ""
+  },
+  {
+    "id": "D02",
+    "name": "Repair upstream screening works",
+    "department": "Pre-Approval",
+    "assignedPerson": "Omiflo Civil works Team",
+    "status": "Not Started",
+    "priority": "CRITICAL",
+    "startWeek": 1,
+    "duration": 2,
+    "endWeek": 2,
+    "completion": 0.0,
+    "description": "The Bio-Screen works have been completed and are operational. However, construction of the grit chambers has not yet commenced, as this section is currently being used as an access route for transporting materials. We are also awaiting the relocation of the gate before proceeding with the grit chamber works.",
+    "notes": "Delayed by the gate relocation"
+  },
+  {
+    "id": "D05",
+    "name": "Pump panels ×4 + doser panel (order)",
+    "department": "Supply",
+    "assignedPerson": "Omiflo Procurement Team",
+    "status": "In Progress",
+    "priority": "LOW",
+    "startWeek": 1,
+    "duration": 1,
+    "endWeek": 1,
+    "completion": 0.0,
+    "description": "No scope description has been added yet — use the detail page to record the scope of work for this deliverable.",
+    "notes": ""
+  },
+  {
+    "id": "D06",
+    "name": "Pump panels delivery & inspection",
+    "department": "Supply",
+    "assignedPerson": "Omiflo Procurement Team",
+    "status": "In Progress",
+    "priority": "LOW",
+    "startWeek": 3,
+    "duration": 1,
+    "endWeek": 3,
+    "completion": 0.0,
+    "description": "No scope description has been added yet — use the detail page to record the scope of work for this deliverable.",
+    "notes": ""
+  },
+  {
+    "id": "D07",
+    "name": "SS bio-screen + grit chamber (supply)",
+    "department": "Supply",
+    "assignedPerson": "Omiflo Procurement Team",
+    "status": "Not Started",
+    "priority": "HIGH",
+    "startWeek": 1,
+    "duration": 1,
+    "endWeek": 1,
+    "completion": 0.0,
+    "description": "No scope description has been added yet — use the detail page to record the scope of work for this deliverable.",
+    "notes": ""
+  },
+  {
+    "id": "D08",
+    "name": "Dosing pump, valves, NRVs, level sensors",
+    "department": "Supply",
+    "assignedPerson": "Omiflo Procurement Team",
+    "status": "Not Started",
+    "priority": "HIGH",
+    "startWeek": 1,
+    "duration": 1,
+    "endWeek": 1,
+    "completion": 0.0,
+    "description": "No scope description has been added yet — use the detail page to record the scope of work for this deliverable.",
+    "notes": ""
+  },
+  {
+    "id": "D09",
+    "name": "HDPE pipe (3×100m) + fittings",
+    "department": "Supply",
+    "assignedPerson": "Omiflo Procurement Team",
+    "status": "Not Started",
+    "priority": "LOW",
+    "startWeek": 1,
+    "duration": 1,
+    "endWeek": 1,
+    "completion": 0.0,
+    "description": "No scope description has been added yet — use the detail page to record the scope of work for this deliverable.",
+    "notes": ""
+  },
+  {
+    "id": "D10",
+    "name": "FGF phytoremediation plant stock",
+    "department": "Supply",
+    "assignedPerson": "Omiflo civil works Team",
+    "status": "Not Started",
+    "priority": "LOW",
+    "startWeek": 3,
+    "duration": 1,
+    "endWeek": 3,
+    "completion": 0.0,
+    "description": "No scope description has been added yet — use the detail page to record the scope of work for this deliverable.",
+    "notes": ""
+  },
+  {
+    "id": "D11",
+    "name": "Site set-out & topographic survey",
+    "department": "Civil Works",
+    "assignedPerson": "Site Engineer",
+    "status": "Completed",
+    "priority": "CRITICAL",
+    "startWeek": 2,
+    "duration": 1,
+    "endWeek": 2,
+    "completion": 0.0,
+    "description": "No scope description has been added yet — use the detail page to record the scope of work for this deliverable.",
+    "notes": ""
+  },
+  {
+    "id": "D12",
+    "name": "ABR excavation & blinding",
+    "department": "Civil Works",
+    "assignedPerson": "Site Engineer",
+    "status": "In Progress",
+    "priority": "CRITICAL",
+    "startWeek": 2,
+    "duration": 2,
+    "endWeek": 3,
+    "completion": 0.0,
+    "description": "No scope description has been added yet — use the detail page to record the scope of work for this deliverable.",
+    "notes": ""
+  },
+  {
+    "id": "D13",
+    "name": "ABR reinforced concrete walls & roof",
+    "department": "Civil Works",
+    "assignedPerson": "Site Engineer",
+    "status": "Not Started",
+    "priority": "CRITICAL",
+    "startWeek": 4,
+    "duration": 2,
+    "endWeek": 5,
+    "completion": 0.0,
+    "description": "No scope description has been added yet — use the detail page to record the scope of work for this deliverable.",
+    "notes": ""
+  },
+  {
+    "id": "D14",
+    "name": "Lagoon excavation ×3 ponds",
+    "department": "Civil Works",
+    "assignedPerson": "Site Engineer",
+    "status": "Not Started",
+    "priority": "HIGH",
+    "startWeek": 2,
+    "duration": 1,
+    "endWeek": 2,
+    "completion": 0.0,
+    "description": "No scope description has been added yet — use the detail page to record the scope of work for this deliverable.",
+    "notes": ""
+  },
+  {
+    "id": "D15",
+    "name": "Lagoon liner & berm finishing",
+    "department": "Civil Works",
+    "assignedPerson": "Site Engineer",
+    "status": "Not Started",
+    "priority": "HIGH",
+    "startWeek": 3,
+    "duration": 1,
+    "endWeek": 3,
+    "completion": 0.0,
+    "description": "No scope description has been added yet — use the detail page to record the scope of work for this deliverable.",
+    "notes": ""
+  },
+  {
+    "id": "D16",
+    "name": "70m³ chlorine contact chamber (RC)",
+    "department": "Civil Works",
+    "assignedPerson": "Site Engineer",
+    "status": "Not Started",
+    "priority": "HIGH",
+    "startWeek": 4,
+    "duration": 2,
+    "endWeek": 5,
+    "completion": 0.0,
+    "description": "No scope description has been added yet — use the detail page to record the scope of work for this deliverable.",
+    "notes": ""
+  },
+  {
+    "id": "D17",
+    "name": "EQ tank repurpose & inlet screening install",
+    "department": "Civil Works",
+    "assignedPerson": "Site Engineer",
+    "status": "Not Started",
+    "priority": "MEDIUM",
+    "startWeek": 4,
+    "duration": 1,
+    "endWeek": 4,
+    "completion": 0.0,
+    "description": "No scope description has been added yet — use the detail page to record the scope of work for this deliverable.",
+    "notes": ""
+  },
+  {
+    "id": "D18",
+    "name": "Interconnecting pipework & chambers",
+    "department": "Civil Works",
+    "assignedPerson": "Site Engineer",
+    "status": "Not Started",
+    "priority": "CRITICAL",
+    "startWeek": 5,
+    "duration": 1,
+    "endWeek": 5,
+    "completion": 0.0,
+    "description": "No scope description has been added yet — use the detail page to record the scope of work for this deliverable.",
+    "notes": ""
+  },
+  {
+    "id": "D19",
+    "name": "EQ pump station install (EQ-P1, EQ-P2)",
+    "department": "M&E",
+    "assignedPerson": "Site Engineer",
+    "status": "Not Started",
+    "priority": "HIGH",
+    "startWeek": 5,
+    "duration": 1,
+    "endWeek": 5,
+    "completion": 0.0,
+    "description": "No scope description has been added yet — use the detail page to record the scope of work for this deliverable.",
+    "notes": ""
+  },
+  {
+    "id": "D20",
+    "name": "Contact chamber pump station (CC-P1, CC-P2)",
+    "department": "M&E",
+    "assignedPerson": "Site Engineer",
+    "status": "Not Started",
+    "priority": "HIGH",
+    "startWeek": 6,
+    "duration": 1,
+    "endWeek": 6,
+    "completion": 0.0,
+    "description": "No scope description has been added yet — use the detail page to record the scope of work for this deliverable.",
+    "notes": ""
+  },
+  {
+    "id": "D21",
+    "name": "Panel installation ×4 pump + 1 doser",
+    "department": "M&E",
+    "assignedPerson": "Site Engineer",
+    "status": "Not Started",
+    "priority": "HIGH",
+    "startWeek": 5,
+    "duration": 1,
+    "endWeek": 5,
+    "completion": 0.0,
+    "description": "No scope description has been added yet — use the detail page to record the scope of work for this deliverable.",
+    "notes": ""
+  },
+  {
+    "id": "D22",
+    "name": "Chlorine dosing system (tank + pump)",
+    "department": "M&E",
+    "assignedPerson": "Site Engineer",
+    "status": "Not Started",
+    "priority": "HIGH",
+    "startWeek": 6,
+    "duration": 1,
+    "endWeek": 6,
+    "completion": 0.0,
+    "description": "No scope description has been added yet — use the detail page to record the scope of work for this deliverable.",
+    "notes": ""
+  },
+  {
+    "id": "D23",
+    "name": "FGF plant establishment (phytoremediation)",
+    "department": "M&E",
+    "assignedPerson": "Site Engineer",
+    "status": "Not Started",
+    "priority": "MEDIUM",
+    "startWeek": 6,
+    "duration": 2,
+    "endWeek": 7,
+    "completion": 0.0,
+    "description": "No scope description has been added yet — use the detail page to record the scope of work for this deliverable.",
+    "notes": ""
+  },
+  {
+    "id": "D24",
+    "name": "ABR hydraulic test & cure sign-off",
+    "department": "Commissioning",
+    "assignedPerson": "Philip Njoroge",
+    "status": "Not Started",
+    "priority": "CRITICAL",
+    "startWeek": 6,
+    "duration": 1,
+    "endWeek": 6,
+    "completion": 0.0,
+    "description": "No scope description has been added yet — use the detail page to record the scope of work for this deliverable.",
+    "notes": ""
+  },
+  {
+    "id": "D25",
+    "name": "ABR inoculation & biological start-up",
+    "department": "Commissioning",
+    "assignedPerson": "Philip Njoroge",
+    "status": "Not Started",
+    "priority": "CRITICAL",
+    "startWeek": 7,
+    "duration": 1,
+    "endWeek": 7,
+    "completion": 0.0,
+    "description": "No scope description has been added yet — use the detail page to record the scope of work for this deliverable.",
+    "notes": ""
+  },
+  {
+    "id": "D26",
+    "name": "Lift system FAT / panel commissioning",
+    "department": "Commissioning",
+    "assignedPerson": "Site Engineer",
+    "status": "Not Started",
+    "priority": "HIGH",
+    "startWeek": 7,
+    "duration": 1,
+    "endWeek": 7,
+    "completion": 0.0,
+    "description": "No scope description has been added yet — use the detail page to record the scope of work for this deliverable.",
+    "notes": ""
+  },
+  {
+    "id": "D27",
+    "name": "Integrated system wet commissioning",
+    "department": "Commissioning",
+    "assignedPerson": "Philip Njoroge",
+    "status": "Not Started",
+    "priority": "CRITICAL",
+    "startWeek": 8,
+    "duration": 1,
+    "endWeek": 8,
+    "completion": 0.0,
+    "description": "No scope description has been added yet — use the detail page to record the scope of work for this deliverable.",
+    "notes": ""
+  },
+  {
+    "id": "D28",
+    "name": "Effluent sampling & compliance verification",
+    "department": "Commissioning",
+    "assignedPerson": "Environmental Consultant",
+    "status": "Not Started",
+    "priority": "CRITICAL",
+    "startWeek": 9,
+    "duration": 1,
+    "endWeek": 9,
+    "completion": 0.0,
+    "description": "No scope description has been added yet — use the detail page to record the scope of work for this deliverable.",
+    "notes": ""
+  },
+  {
+    "id": "D29",
+    "name": "O&M contract sign & staff onboarding",
+    "department": "O&M",
+    "assignedPerson": "Philip Njoroge",
+    "status": "Not Started",
+    "priority": "HIGH",
+    "startWeek": 7,
+    "duration": 1,
+    "endWeek": 7,
+    "completion": 0.0,
+    "description": "No scope description has been added yet — use the detail page to record the scope of work for this deliverable.",
+    "notes": ""
+  },
+  {
+    "id": "D30",
+    "name": "Omiflo O&M operations – Phase 1 live",
+    "department": "O&M",
+    "assignedPerson": "Omiflo O&M Team",
+    "status": "Not Started",
+    "priority": "HIGH",
+    "startWeek": 9,
+    "duration": 2,
+    "endWeek": 10,
+    "completion": 0.0,
+    "description": "No scope description has been added yet — use the detail page to record the scope of work for this deliverable.",
+    "notes": ""
+  },
+  {
+    "id": "D31",
+    "name": "Phase 2 trigger monitoring (BOD load data)",
+    "department": "O&M",
+    "assignedPerson": "Omiflo O&M Team",
+    "status": "Not Started",
+    "priority": "MEDIUM",
+    "startWeek": 9,
+    "duration": 2,
+    "endWeek": 10,
+    "completion": 0.0,
+    "description": "No scope description has been added yet — use the detail page to record the scope of work for this deliverable.",
+    "notes": ""
+  }
+];
+const PROJECT_FACTS = [
+  { key:"effluent", label:"Target effluent quality", value:"≤30 mg/L BOD before quarry discharge" },
+  { key:"designflow", label:"Design flow Phase 1", value:"300 m³/day · Ultimate: 1,550 m³/day" },
+  { key:"abr", label:"ABR volume Phase 1", value:"400 m³ (expandable to 800 m³ Phase 3)" },
+  { key:"lagoon", label:"Lagoon train", value:"3 ponds in series: 3×(16m×7m×3m)" }
+];
+
+let overrides = {};
+
+// Firebase Realtime Database keys can't contain '.', '#', '$', '[', ']', '/'.
+// None of our IDs (D01, L01, _config, etc.) contain those characters, but we
+// keep this translation layer as a safety net so a future ID naming change
+// can never silently break saving the way it did on the MKSC tracker.
+function sanitizeKey(k){ return String(k).replace(/[.#$\[\]\/]/g, '_'); }
+function sanitizeForFirebase(obj){
+  const out = {};
+  Object.keys(obj||{}).forEach(k=>{ out[sanitizeKey(k)] = obj[k]; });
+  return out;
+}
+function desanitizeFromFirebase(obj){ return obj || {}; }
+
+let activeFilter = "ALL";
+let statusFilter = "ALL";
+let searchTerm = "";
+let currentId = null;
+let currentView = "dashboard";
+let applyingRemote = false;
+
+function pct(v){ return Math.round((v||0)*100); }
+function weekLabel(s){
+  if(s.startWeek===s.endWeek) return `Wk ${s.startWeek}`;
+  return `Wk ${s.startWeek}–${s.endWeek}`;
+}
+function programmeWeeks(){
+  return (overrides._config && overrides._config.programmeWeeks) || DEFAULT_PROGRAMME_WEEKS;
+}
+function updateTopbarMeta(){
+  const el = document.getElementById('programmeMetaText');
+  if(el) el.textContent = `${programmeWeeks()} weeks`;
+}
+
+function defaultOverride(m){
+  return {
+    name: m.name,
+    department: m.department,
+    assignedPerson: m.assignedPerson,
+    priority: m.priority,
+    startWeek: m.startWeek,
+    duration: m.duration,
+    endWeek: m.endWeek,
+    description: m.description,
+    status: m.status,
+    completion: m.completion || 0,
+    activities: [],
+    log: [],
+    notes: m.notes || ""
+  };
+}
+
+function ensureDefaults(){
+  MILESTONES.forEach(m=>{
+    if(!overrides[m.id]) overrides[m.id] = defaultOverride(m);
+    const o = overrides[m.id];
+    // fill in any fields missing from an older saved record (schema migration)
+    const base = defaultOverride(m);
+    Object.keys(base).forEach(k=>{ if(o[k]===undefined) o[k] = base[k]; });
+  });
+  if(!overrides._config) overrides._config = { programmeWeeks: DEFAULT_PROGRAMME_WEEKS };
+  if(overrides._config.programmeWeeks===undefined) overrides._config.programmeWeeks = DEFAULT_PROGRAMME_WEEKS;
+  if(!overrides._facts) overrides._facts = {};
+  PROJECT_FACTS.forEach(f=>{ if(overrides._facts[f.key]===undefined) overrides._facts[f.key] = f.value; });
+}
+
+function setSyncStatus(connected){
+  const dot = document.getElementById('syncDot');
+  const label = document.getElementById('syncLabel');
+  if(!dot || !label) return;
+  dot.style.background = connected ? '#7A9484' : '#B4772A';
+  label.textContent = connected ? 'live · shared workspace' : 'offline · viewing local copy';
+}
+
+async function loadOverrides(){
+  try{
+    const res = await fetch(`${FIREBASE_URL}/${DB_PATH}.json`);
+    const data = await res.json();
+    overrides = desanitizeFromFirebase(data);
+    setSyncStatus(true);
+  }catch(e){
+    console.error('Load from Firebase failed', e);
+    overrides = {};
+    setSyncStatus(false);
+  }
+  ensureDefaults();
+  updateTopbarMeta();
+}
+
+let saveTimer = null;
+function persist(){
+  clearTimeout(saveTimer);
+  saveTimer = setTimeout(async ()=>{
+    try{
+      applyingRemote = true;
+      const res = await fetch(`${FIREBASE_URL}/${DB_PATH}.json`, {
+        method: 'PUT',
+        headers: {'Content-Type':'application/json'},
+        body: JSON.stringify(sanitizeForFirebase(overrides))
+      });
+      if(!res.ok) throw new Error(`Firebase PUT failed: ${res.status}`);
+      setSyncStatus(true);
+    }catch(e){
+      console.error('Save to Firebase failed', e);
+      setSyncStatus(false);
+    }finally{
+      setTimeout(()=>{ applyingRemote = false; }, 200);
+    }
+  }, 400);
+}
+
+function reRenderActive(){
+  updateTopbarMeta();
+  if(currentView==='dashboard') renderDashboard();
+  else if(currentView==='milestones') renderRows();
+  else if(currentView==='detail') renderDetailView();
+}
+
+function startLiveSync(){
+  try{
+    const es = new EventSource(`${FIREBASE_URL}/${DB_PATH}.json`);
+    es.addEventListener('put', (e)=>{
+      if(applyingRemote) return;
+      try{
+        const msg = JSON.parse(e.data);
+        if(msg.path === '/'){
+          overrides = desanitizeFromFirebase(msg.data);
+          ensureDefaults();
+          reRenderActive();
+          setSyncStatus(true);
+        }
+      }catch(err){ console.error('Live sync parse error', err); }
+    });
+    es.onerror = ()=> setSyncStatus(false);
+    es.onopen = ()=> setSyncStatus(true);
+  }catch(e){
+    console.error('Live sync unavailable', e);
+  }
+}
+
+// s (the "state") is now the single authoritative, editable record for each
+// item — every field a person can see or change lives on it, not on the
+// static MILESTONES array (those only supply defaults on first load).
+function getState(m){ return overrides[m.id] || defaultOverride(m); }
+
+// ---------- Dashboard ----------
+function renderDashboard(){
+  const el = document.getElementById('dashboardView');
+  const total = MILESTONES.length;
+  const counts = {}; STATUSES.forEach(s=>counts[s]=0);
+  const prioCounts = { CRITICAL:0, HIGH:0, MEDIUM:0, LOW:0 };
+  let sumCompletion = 0;
+  MILESTONES.forEach(m=>{
+    const s = getState(m);
+    counts[s.status] = (counts[s.status]||0) + 1;
+    prioCounts[s.priority] = (prioCounts[s.priority]||0) + 1;
+    sumCompletion += (s.completion||0);
+  });
+  const overallPct = total ? Math.round((sumCompletion/total)*100) : 0;
+
+  const teamMap = {};
+  // Teams hidden from the Team performance table (matched case-insensitively)
+  const HIDDEN_TEAMS = ["omiflo procurement", "site engineer", "environmental consultant"];
+  MILESTONES.forEach(m=>{
+    const s = getState(m);
+    const p = s.assignedPerson || "Unassigned";
+    if(HIDDEN_TEAMS.some(h=>p.toLowerCase().startsWith(h))) return;
+    if(!teamMap[p]) teamMap[p] = {assigned:0, complete:0, inprogress:0, pending:0, atrisk:0};
+    teamMap[p].assigned++;
+    if(s.status==="Completed") teamMap[p].complete++;
+    else if(s.status==="In Progress") teamMap[p].inprogress++;
+    else if(s.status==="At Risk") teamMap[p].atrisk++;
+    else teamMap[p].pending++;
+  });
+
+  const statusColors = { "Not Started":"#C9C2AC","In Progress":"#1D70B7","Completed":"#7CB342","At Risk":"#9C3B2E","On Hold":"#8C6A99","N/A":"#B8B2A0" };
+  let barHtml = '';
+  STATUSES.forEach(s=>{
+    const c = counts[s]||0;
+    const w = total ? (c/total*100) : 0;
+    if(w>0) barHtml += `<div style="width:${w}%;background:${statusColors[s]}"></div>`;
+  });
+  let legendHtml = STATUSES.map(s=>`<span><span class="dot" style="background:${statusColors[s]}"></span>${s} (${counts[s]||0})</span>`).join('');
+
+  let prioHtml = `
+    <div class="stat-mini plain" data-nav="milestones"><div class="n">${total}</div><div class="l">Total deliverables</div></div>
+    <div class="stat-mini plain" id="programmeStat"><div class="n" id="programmeWeeksInput">${programmeWeeks()}</div><div class="l">Programme (weeks) — click to edit</div></div>`;
+  PRIORITIES.forEach(p=>{
+    prioHtml += `<div class="stat-mini ${p.toLowerCase()==='critical'?'crit':p.toLowerCase()==='high'?'high':p.toLowerCase()==='medium'?'med':'low'}" data-prio="${p}">
+      <div class="n">${prioCounts[p]||0}</div><div class="l">${p} priority</div></div>`;
+  });
+
+  let teamRows = Object.entries(teamMap).map(([name,d])=>{
+    const cpct = d.assigned ? Math.round(d.complete/d.assigned*100) : 0;
+    return `<tr><td>${name}</td><td>${d.assigned}</td><td>${d.complete}</td><td>${d.inprogress}</td><td>${d.pending}</td><td>${d.atrisk}</td><td>${cpct}%</td></tr>`;
+  }).join('');
+
+  let factRows = PROJECT_FACTS.map(f=>`
+    <tr class="fact-row">
+      <td style="width:220px;color:var(--ink-soft);">${f.label}</td>
+      <td><input type="text" data-fact="${f.key}" value="${(overrides._facts[f.key]||'').replace(/"/g,'&quot;')}"></td>
+    </tr>`).join('');
+
+  el.innerHTML = `
+    <div class="hero-row">
+      <div class="hero-card">
+        <div class="hero-num">${overallPct}%</div>
+        <div class="hero-label">Overall project completion · ${total} deliverables</div>
+      </div>
+      <div class="stat-mini-grid">${prioHtml}</div>
+    </div>
+    <div class="panel">
+      <h2>Status overview</h2>
+      <div class="status-bar">${barHtml}</div>
+      <div class="status-legend">${legendHtml}</div>
+    </div>
+    <div class="panel">
+      <h2>Team performance</h2>
+      <table class="team">
+        <thead><tr><th>Person / Team</th><th>Assigned</th><th>Complete</th><th>In progress</th><th>Not started</th><th>At risk</th><th>Completion</th></tr></thead>
+        <tbody>${teamRows}</tbody>
+      </table>
+    </div>
+    <div class="panel">
+      <h2>Key project facts</h2>
+      <table class="team">
+        <tbody>${factRows}</tbody>
+      </table>
+      <div class="editable-hint">Click any value to edit it. Changes save automatically.</div>
+    </div>
+  `;
+  el.querySelectorAll('.stat-mini[data-prio]').forEach(node=>{
+    node.addEventListener('click', ()=>{ activeFilter = node.getAttribute('data-prio'); switchView('milestones'); });
+  });
+  el.querySelectorAll('.stat-mini[data-nav]').forEach(node=>{
+    node.addEventListener('click', ()=> switchView(node.getAttribute('data-nav')));
+  });
+
+  // Programme length is editable in place: click the number to turn it into an input.
+  const progStat = document.getElementById('programmeStat');
+  progStat.addEventListener('click', function handler(){
+    if(progStat.querySelector('input')) return;
+    const current = programmeWeeks();
+    progStat.innerHTML = `<div class="n"><input type="number" min="1" max="104" value="${current}" id="progInput" style="width:64px;font-family:'Fraunces',serif;font-size:26px;border:1px solid var(--line);border-radius:4px;padding:2px 4px;color:var(--teal-deep);"></div><div class="l">Programme (weeks)</div>`;
+    const inp = document.getElementById('progInput');
+    inp.focus(); inp.select();
+    const commit = ()=>{
+      const v = Math.max(1, parseInt(inp.value,10) || DEFAULT_PROGRAMME_WEEKS);
+      overrides._config.programmeWeeks = v;
+      persist();
+      updateTopbarMeta();
+      renderDashboard();
+    };
+    inp.addEventListener('blur', commit);
+    inp.addEventListener('keydown', (e)=>{ if(e.key==='Enter') inp.blur(); });
+  });
+
+  el.querySelectorAll('input[data-fact]').forEach(inp=>{
+    inp.addEventListener('change', (e)=>{
+      overrides._facts[e.target.getAttribute('data-fact')] = e.target.value;
+      persist();
+    });
+  });
+}
+
+// ---------- Milestones list ----------
+function renderMilestonesView(){
+  const el = document.getElementById('milestonesView');
+  el.innerHTML = `
+    <div class="toolbar">
+      <input class="search" id="searchBox" type="text" placeholder="Search deliverables, phases, people…" value="${searchTerm}">
+      <div class="chip ${activeFilter==='ALL'?'active':''}" data-p="ALL">All priority</div>
+      <div class="chip ${activeFilter==='CRITICAL'?'active':''}" data-p="CRITICAL">Critical</div>
+      <div class="chip ${activeFilter==='HIGH'?'active':''}" data-p="HIGH">High</div>
+      <div class="chip ${activeFilter==='MEDIUM'?'active':''}" data-p="MEDIUM">Medium</div>
+      <div class="chip ${activeFilter==='LOW'?'active':''}" data-p="LOW">Low</div>
+      <select class="filter-select" id="statusSelect">
+        <option value="ALL">All statuses</option>
+        ${STATUSES.map(s=>`<option value="${s}" ${statusFilter===s?'selected':''}>${s}</option>`).join('')}
+      </select>
+    </div>
+    <div id="rowsWrap"></div>
+    <div class="editable-hint">Click any deliverable to edit its name, phase, owner, schedule, description, and log — everything here is editable.</div>
+  `;
+  document.getElementById('searchBox').addEventListener('input', (e)=>{ searchTerm = e.target.value; renderRows(); });
+  document.getElementById('statusSelect').addEventListener('change', (e)=>{ statusFilter = e.target.value; renderRows(); });
+  el.querySelectorAll('.chip').forEach(c=>{
+    c.addEventListener('click', ()=>{ activeFilter = c.getAttribute('data-p'); renderMilestonesView(); });
+  });
+  renderRows();
+}
+
+function renderRows(){
+  const wrap = document.getElementById('rowsWrap');
+  if(!wrap) return;
+  let list = MILESTONES.slice();
+  if(activeFilter !== 'ALL') list = list.filter(m=>getState(m).priority===activeFilter);
+  if(statusFilter !== 'ALL') list = list.filter(m=>getState(m).status===statusFilter);
+  if(searchTerm.trim()){
+    const q = searchTerm.toLowerCase();
+    list = list.filter(m => {
+      const s = getState(m);
+      return (s.name+" "+s.description+" "+(s.assignedPerson||"")+" "+s.department+" "+m.id).toLowerCase().includes(q);
+    });
+  }
+  const filtering = activeFilter!=='ALL' || statusFilter!=='ALL' || searchTerm.trim();
+
+  if(list.length===0){
+    wrap.innerHTML = `<div class="empty">No deliverables match these filters. Try clearing the search or filters.</div>`;
+    return;
+  }
+
+  if(filtering){
+    list.sort((a,b)=> PRIORITY_ORDER[getState(a).priority]-PRIORITY_ORDER[getState(b).priority] || getState(a).startWeek-getState(b).startWeek);
+    wrap.innerHTML = list.map(rowHtml).join('');
+  } else {
+    // Default view: real on-site execution order — chronological by start week
+    // (then by end week, then priority) rather than the static administrative
+    // phase grouping. A phase banner is shown whenever the phase changes as
+    // we walk through, so it reflects how work actually overlaps on site.
+    list.sort((a,b)=>{
+      const sa = getState(a), sb = getState(b);
+      return sa.startWeek - sb.startWeek || sa.endWeek - sb.endWeek || PRIORITY_ORDER[sa.priority]-PRIORITY_ORDER[sb.priority];
+    });
+    let html = '';
+    let lastPhase = null;
+    list.forEach(m=>{
+      const phase = getState(m).department;
+      if(phase !== lastPhase){ html += `<div class="phase-banner">Phase: ${phase}</div>`; lastPhase = phase; }
+      html += rowHtml(m);
+    });
+    wrap.innerHTML = html;
+  }
+
+  wrap.querySelectorAll('.m-row').forEach(row=>{
+    row.addEventListener('click', ()=> openDetail(row.getAttribute('data-id')));
+  });
+}
+
+function rowHtml(m){
+  const s = getState(m);
+  const p = pct(s.completion);
+  return `
+    <div class="m-row" data-id="${m.id}">
+      <div class="id">${m.id}</div>
+      <div class="name">${s.name}<span class="assigned">${s.assignedPerson||''} · ${s.department||''}</span></div>
+      <div><span class="tag ${s.priority}">${s.priority}</span></div>
+      <div><span class="tag ${STATUS_CLASS[s.status]}">${s.status}</span></div>
+      <div class="due">${weekLabel(s)}</div>
+      <div>
+        <div class="bar-wrap"><div class="bar-fill" style="width:${p}%"></div></div>
+        <div class="pct">${p}% complete</div>
+      </div>
+    </div>`;
+}
+
+// ---------- Detail page ----------
+function openDetail(id){
+  currentId = id;
+  switchView('detail');
+}
+
+function renderDetailView(){
+  const el = document.getElementById('detailView');
+  const m = MILESTONES.find(x=>x.id===currentId);
+  if(!m){ el.innerHTML = `<div class="empty">Deliverable not found.</div>`; return; }
+  const s = getState(m);
+
+  el.innerHTML = `
+    <div class="m-page-head">
+      <div class="breadcrumb"><span data-nav="dashboard">Dashboard</span> &nbsp;/&nbsp; <span data-nav="milestones">Master Tracker</span> &nbsp;/&nbsp; ${m.id}</div>
+      <div class="did">Vipingo Development · Wastewater Treatment Expansion — Phase 1 · Consultant: Omiflo Limited</div>
+      <input type="text" class="name-input" id="nameInput" value="${s.name.replace(/"/g,'&quot;')}">
+      <div class="tags">
+        <span class="tag ${s.priority}" id="headPrioTag">${s.priority}</span>
+        <span class="tag ${STATUS_CLASS[s.status]}" id="headStatusTag" style="margin-left:6px;">${s.status}</span>
+      </div>
+    </div>
+
+    <div class="panel section">
+      <h3>Deliverable details — all fields editable</h3>
+      <div class="field-row" style="margin-bottom:14px;">
+        <div class="field"><label>Owner</label><input type="text" id="ownerInput" value="${(s.assignedPerson||'').replace(/"/g,'&quot;')}"></div>
+        <div class="field"><label>Phase</label><input type="text" id="deptInput" value="${(s.department||'').replace(/"/g,'&quot;')}"></div>
+        <div class="field"><label>Priority</label>
+          <select id="priorityInput">${PRIORITIES.map(p=>`<option value="${p}" ${s.priority===p?'selected':''}>${p}</option>`).join('')}</select>
+        </div>
+        <div class="field"><label>Status</label>
+          <select id="statusInput">${STATUSES.map(st=>`<option value="${st}" ${s.status===st?'selected':''}>${st}</option>`).join('')}</select>
+        </div>
+      </div>
+      <div class="field-row">
+        <div class="field"><label>Start week</label><input type="number" id="startWeekInput" min="1" max="104" value="${s.startWeek}"></div>
+        <div class="field"><label>Duration (weeks)</label><input type="number" id="durationInput" min="1" max="52" value="${s.duration}"></div>
+        <div class="field"><label>End week (calculated)</label><input type="text" id="endWeekDisplay" value="Week ${s.endWeek}" disabled></div>
+      </div>
+      <div class="slider-row">
+        <input type="range" id="completionInput" min="0" max="100" value="${pct(s.completion)}">
+        <span class="val" id="completionVal">${pct(s.completion)}%</span>
+      </div>
+    </div>
+
+    <div class="panel section">
+      <h3>Description / scope of work</h3>
+      <textarea class="desc-input" id="descInput" placeholder="Describe the scope of work for this deliverable…">${s.description}</textarea>
+      <textarea class="notes-input" id="notesInput" placeholder="Field notes (optional)…">${s.notes}</textarea>
+    </div>
+
+    <div class="panel section">
+      <h3>Activity checklist</h3>
+      <table class="activity-table">
+        <thead><tr><th style="width:32px;">#</th><th>Activity / Sub-task</th><th style="width:130px;">Responsible</th><th style="width:120px;">Due date</th><th style="width:110px;">Status</th><th>Notes</th><th style="width:24px;"></th></tr></thead>
+        <tbody id="activityRows"></tbody>
+      </table>
+      <div class="add-activity-row">
+        <input type="text" id="newActText" placeholder="Activity / sub-task">
+        <input type="text" id="newActResp" placeholder="Responsible">
+        <input type="date" id="newActDue">
+        <select id="newActStatus">${STATUSES.map(st=>`<option value="${st}">${st}</option>`).join('')}</select>
+        <input type="text" id="newActNotes" placeholder="Notes">
+        <button class="btn" id="addActBtn">Add activity</button>
+      </div>
+    </div>
+
+    <div class="panel section">
+      <h3>Comments / logbook</h3>
+      <div id="logItems"></div>
+      <div class="log-form">
+        <input type="text" id="logBy" placeholder="Your name">
+        <input type="date" id="logDate" value="${new Date().toISOString().slice(0,10)}">
+        <input type="text" id="logAction" placeholder="Action required (optional)">
+        <textarea id="logEntry" placeholder="Log entry…"></textarea>
+      </div>
+      <button class="btn" id="addLogBtn">Add entry</button>
+    </div>
+
+    <div class="page-footer-nav">
+      <span data-nav="dashboard">⬅ Back to Dashboard</span>
+      <span data-nav="milestones">📋 Master Tracker</span>
+    </div>
+    <div class="save-note">Every field on this page — including the title, description, schedule and priority — saves automatically and is shared with the whole team.</div>
+  `;
+
+  renderActivities();
+  renderLog();
+
+  el.querySelectorAll('[data-nav]').forEach(n=>{
+    n.addEventListener('click', ()=> switchView(n.getAttribute('data-nav')));
+  });
+
+  document.getElementById('nameInput').addEventListener('change', (e)=>{
+    s.name = e.target.value; persist();
+  });
+  document.getElementById('ownerInput').addEventListener('change', (e)=>{
+    s.assignedPerson = e.target.value; persist();
+  });
+  document.getElementById('deptInput').addEventListener('change', (e)=>{
+    s.department = e.target.value; persist();
+  });
+  document.getElementById('priorityInput').addEventListener('change', (e)=>{
+    s.priority = e.target.value;
+    const tag = document.getElementById('headPrioTag');
+    tag.className = `tag ${e.target.value}`;
+    tag.textContent = e.target.value;
+    persist();
+  });
+  document.getElementById('statusInput').addEventListener('change', (e)=>{
+    s.status = e.target.value;
+    const tag = document.getElementById('headStatusTag');
+    tag.className = `tag ${STATUS_CLASS[e.target.value]}`;
+    tag.textContent = e.target.value;
+    persist();
+  });
+  function recalcEnd(){
+    s.endWeek = s.startWeek + s.duration - 1;
+    document.getElementById('endWeekDisplay').value = `Week ${s.endWeek}`;
+  }
+  document.getElementById('startWeekInput').addEventListener('change', (e)=>{
+    s.startWeek = Math.max(1, parseInt(e.target.value,10) || 1);
+    recalcEnd(); persist();
+  });
+  document.getElementById('durationInput').addEventListener('change', (e)=>{
+    s.duration = Math.max(1, parseInt(e.target.value,10) || 1);
+    recalcEnd(); persist();
+  });
+  document.getElementById('completionInput').addEventListener('input', (e)=>{
+    document.getElementById('completionVal').textContent = e.target.value+'%';
+  });
+  document.getElementById('completionInput').addEventListener('change', (e)=>{
+    s.completion = parseInt(e.target.value,10)/100;
+    persist();
+  });
+  document.getElementById('descInput').addEventListener('change', (e)=>{
+    s.description = e.target.value; persist();
+  });
+  document.getElementById('notesInput').addEventListener('change', (e)=>{
+    s.notes = e.target.value; persist();
+  });
+
+  document.getElementById('addActBtn').addEventListener('click', ()=>{
+    const text = document.getElementById('newActText').value.trim();
+    if(!text) return;
+    s.activities.push({
+      text,
+      responsible: document.getElementById('newActResp').value.trim(),
+      dueDate: document.getElementById('newActDue').value,
+      status: document.getElementById('newActStatus').value,
+      notes: document.getElementById('newActNotes').value.trim()
+    });
+    document.getElementById('newActText').value='';
+    document.getElementById('newActResp').value='';
+    document.getElementById('newActDue').value='';
+    document.getElementById('newActNotes').value='';
+    renderActivities();
+    persist();
+  });
+
+  document.getElementById('addLogBtn').addEventListener('click', ()=>{
+    const entry = document.getElementById('logEntry').value.trim();
+    if(!entry) return;
+    s.log.unshift({
+      date: document.getElementById('logDate').value || new Date().toISOString().slice(0,10),
+      by: document.getElementById('logBy').value.trim() || 'Unspecified',
+      entry,
+      action: document.getElementById('logAction').value.trim()
+    });
+    document.getElementById('logEntry').value='';
+    document.getElementById('logAction').value='';
+    renderLog();
+    persist();
+  });
+}
+
+function renderActivities(){
+  const m = MILESTONES.find(x=>x.id===currentId);
+  const s = getState(m);
+  const tbody = document.getElementById('activityRows');
+  if(!tbody) return;
+  if(s.activities.length===0){
+    tbody.innerHTML = `<tr><td colspan="7" style="color:var(--ink-soft);text-align:center;padding:14px;">No sub-tasks logged yet — add the first one below.</td></tr>`;
+    return;
+  }
+  tbody.innerHTML = s.activities.map((a,i)=>`
+    <tr>
+      <td class="rownum">${i+1}</td>
+      <td><input type="text" data-i="${i}" data-f="text" value="${(a.text||'').replace(/"/g,'&quot;')}"></td>
+      <td><input type="text" data-i="${i}" data-f="responsible" value="${(a.responsible||'').replace(/"/g,'&quot;')}"></td>
+      <td><input type="date" data-i="${i}" data-f="dueDate" value="${a.dueDate||''}"></td>
+      <td><select data-i="${i}" data-f="status">${STATUSES.map(st=>`<option value="${st}" ${a.status===st?'selected':''}>${st}</option>`).join('')}</select></td>
+      <td><input type="text" data-i="${i}" data-f="notes" value="${(a.notes||'').replace(/"/g,'&quot;')}"></td>
+      <td><button class="del-btn" data-i="${i}">✕</button></td>
+    </tr>`).join('');
+  tbody.querySelectorAll('input,select').forEach(inp=>{
+    inp.addEventListener('change', (e)=>{
+      const i = parseInt(e.target.getAttribute('data-i'));
+      const f = e.target.getAttribute('data-f');
+      s.activities[i][f] = e.target.value;
+      persist();
+    });
+  });
+  tbody.querySelectorAll('.del-btn').forEach(btn=>{
+    btn.addEventListener('click', (e)=>{
+      s.activities.splice(parseInt(e.target.getAttribute('data-i')),1);
+      renderActivities();
+      persist();
+    });
+  });
+}
+
+function renderLog(){
+  const m = MILESTONES.find(x=>x.id===currentId);
+  const s = getState(m);
+  const wrap = document.getElementById('logItems');
+  if(!wrap) return;
+  if(s.log.length===0){
+    wrap.innerHTML = `<div style="color:var(--ink-soft);font-size:12.5px;margin-bottom:10px;">No entries yet.</div>`;
+    return;
+  }
+  wrap.innerHTML = s.log.map(l=>`
+    <div class="log-entry">
+      <div class="lmeta"><span>${l.by}</span><span>${l.date}</span></div>
+      <div>${l.entry}</div>
+      ${l.action ? `<div class="action">Action required: ${l.action}</div>` : ''}
+    </div>`).join('');
+}
+
+// ---------- Nav ----------
+function switchView(view){
+  currentView = view;
+  document.querySelectorAll('.rail-btn').forEach(b=>b.classList.toggle('active', b.getAttribute('data-view')===view));
+  document.getElementById('dashboardView').style.display = view==='dashboard' ? '' : 'none';
+  document.getElementById('milestonesView').style.display = view==='milestones' ? '' : 'none';
+  document.getElementById('detailView').style.display = view==='detail' ? '' : 'none';
+  if(view==='dashboard') renderDashboard();
+  if(view==='milestones') renderMilestonesView();
+  if(view==='detail') renderDetailView();
+  window.scrollTo(0,0);
+}
+
+document.querySelectorAll('.rail-btn').forEach(b=>{
+  b.addEventListener('click', ()=> switchView(b.getAttribute('data-view')));
+});
+
+(async function init(){
+  await loadOverrides();
+  updateTopbarMeta();
+  renderDashboard();
+  startLiveSync();
+})();
+</script>
+</body>
+</html>
